@@ -1,0 +1,32 @@
+[
+  {
+    "id": "cover-letter-pm",
+    "kind": "application",
+    "task": "Write a cover letter (under 250 words) for an associate product manager role at Fieldnote, a startup that makes note-taking software for field nurses. Facts: second-year MBA at Stanford GSB; three years as a nurse at a county hospital in Fresno; built an Excel tool for shift handovers that cut handover from about 25 to 10 minutes; TA for a product management course."
+  },
+  {
+    "id": "why-this-program",
+    "kind": "application",
+    "task": "Write a 200-word answer to 'Why do you want to join this climate-tech fellowship?' Facts: worked two years at a solar installer in Pune doing customer operations; saw that most delayed installs came from permit paperwork, not hardware; built a checklist that cut average permit time from 6 weeks to 3; now wants to work on permitting software."
+  },
+  {
+    "id": "email-professor",
+    "kind": "email",
+    "task": "Write an email to Professor Okafor asking for 20 minutes to discuss her paper on inventory simulation. Facts: I'm an MBA student; working on an OSM class project simulating restocking at a campus cafe; her paper assumes demand is independent across days, our cafe data shows strong Monday spikes; free Tuesday and Thursday afternoons."
+  },
+  {
+    "id": "email-deadline-slip",
+    "kind": "email",
+    "task": "Write an email to my project team telling them our market-sizing deck will be two days late. Facts: the survey vendor delivered data on Friday instead of Tuesday; I'll have a draft by Wednesday 5pm; I need Ravi to check the pricing assumptions by Tuesday; the class deadline is Friday so we are still on time."
+  },
+  {
+    "id": "essay-first-job",
+    "kind": "essay",
+    "task": "Write a 250-word reflective essay on a lesson from a first job. Facts: first job was at a bakery at 16; owner made every new hire spend a week only washing dishes; learned which pans were hardest to clean and started suggesting recipe changes; the owner adopted one (lining trays with parchment)."
+  },
+  {
+    "id": "essay-ai-in-class",
+    "kind": "essay",
+    "task": "Write a 250-word opinion piece arguing that MBA case discussions should allow AI tools during preparation but not during class. Facts: as a TA I graded 120 participation posts this term; posts written with heavy AI help were longer but cited fewer specifics from the case; the best discussions happened when students disagreed with each other."
+  }
+]

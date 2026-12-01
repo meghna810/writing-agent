@@ -1,0 +1,12 @@
+node_modules/
+.eve/
+.env
+.env.*
+!.env.example
+.vercel/
+# Your own writing and edit history stay out of the repo
+private/
+outbox/
+.output/
+dist/
+memory/
