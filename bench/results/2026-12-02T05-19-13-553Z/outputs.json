@@ -1,0 +1,625 @@
+[
+  {
+    "task": "cover-letter-pm",
+    "model": "gemini-3-flash-preview",
+    "condition": "raw",
+    "text": "Dear Fieldnote Team,\n\nAs a second-year MBA candidate at Stanford GSB with three years of experience as a nurse at a county hospital in Fresno, I am thrilled to apply for the Associate Product Manager role. Fieldnote’s mission to streamline documentation for field nurses resonates deeply with me; I have lived the frustrations of inefficient note-taking firsthand.\n\nDuring my time in Fresno, I saw how administrative friction directly impacted patient care. To solve this, I developed an automated Excel tool for shift handovers. By identifying core user pain points and iterating on the design, I reduced handover times from 25 minutes to just 10, significantly increasing my team’s operational efficiency. This experience ignited my passion for building tools that empower healthcare professionals.\n\nAt Stanford, I have formalized this interest by serving as a Teaching Assistant for the Product Management course, where I help students master the balance of user needs, technical constraints, and business goals. My unique blend of clinical expertise and PM rigor allows me to translate complex field requirements into intuitive product features.\n\nI am eager to bring my frontline perspective and product mindset to Fieldnote to help field nurses spend less time on paperwork and more time with patients. Thank you for your time and consideration.",
+    "rounds": 1,
+    "slop": {
+      "words": 209,
+      "blocking": 1,
+      "warnings": 0,
+      "per100Words": 0.5,
+      "findings": [
+        {
+          "rule": "stock-opener-closer",
+          "severity": "block",
+          "why": "Stock email lines nobody reads (I hope this finds you well, don't hesitate to reach out).",
+          "count": 1,
+          "examples": [
+            "Thank you for your time and consideration"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "task": "cover-letter-pm",
+    "model": "gemini-3-flash-preview",
+    "condition": "instructions",
+    "text": "I’m applying for the Associate Product Manager role at Fieldnote. I spent three years as a nurse at a county hospital in Fresno and I’ve lived the documentation problems your software solves. Can we schedule a call next week to discuss how I can help your team?\n\nIn Fresno, I built an Excel tool to fix our shift handovers. It cut the process from 25 minutes down to 10. That is 15 minutes of administrative friction removed from every nurse’s shift change. I want to bring that same focus on efficiency to your platform.\n\nI’m a second-year MBA at Stanford GSB and the Teaching Assistant for the product management course. I help students navigate the trade-offs of feature development. I understand product theory, and I know the physical demands of field nursing.\n\nI have the clinical context and the product training to help Fieldnote scale.",
+    "rounds": 1,
+    "slop": {
+      "words": 145,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "cover-letter-pm",
+    "model": "gemini-3-flash-preview",
+    "condition": "agent",
+    "text": "I spent three years as a nurse at a county hospital in Fresno. I am applying for the Associate Product Manager role because I want to build the note-taking tools I needed on those wards.\n\nEvery shift in Fresno ended with a 25-minute handover. We relied on scribbled notes and memory, which meant the incoming shift always started behind schedule. I built an Excel tool to standardize these updates and cut handover time to 10 minutes.\n\nThe technical work was straightforward. The real challenge was designing an interface that worked for a nurse who had been on her feet for twelve hours. That focus on the user is why I’m currently a teaching assistant for the product management course at Stanford GSB, where I am a second-year MBA.\n\nI have a summary of the handover tool and the user feedback that shaped it. I'd like to show you how those insights apply to what you’re building at Fieldnote.",
+    "rounds": 1,
+    "slop": {
+      "words": 158,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "why-this-program",
+    "model": "gemini-3-flash-preview",
+    "condition": "raw",
+    "text": "Over the past two years working in customer operations at a solar installer in Pune, I witnessed firsthand how soft costs hinder the energy transition. While hardware prices continue to plummet, the \"soft\" barriers—specifically local permitting—remain the primary bottleneck. I observed that our longest installation delays didn’t stem from supply chain issues or labor shortages, but from dense, uncoordinated paperwork.\n\nTo address this, I developed a standardized compliance checklist that streamlined our internal filings. By systematizing the documentation process, I successfully reduced our average permit turnaround time from six weeks to just three. This 50% improvement confirmed my thesis: administrative friction is a solvable problem that requires dedicated operational logic rather than just more manual labor.\n\nHowever, manual checklists are not scalable for the pace of deployment required to hit global climate targets. I want to join this fellowship to transition from operational workarounds to building robust permitting software. I am eager to collaborate with fellow innovators to digitize and automate these bureaucratic hurdles across different jurisdictions. By joining this fellowship, I aim to transform the permit process from a hurdle into a highway, accelerating solar adoption at the scale the climate crisis demands.",
+    "rounds": 1,
+    "slop": {
+      "words": 196,
+      "blocking": 0,
+      "warnings": 2,
+      "per100Words": 1,
+      "findings": [
+        {
+          "rule": "em-dash-overuse",
+          "severity": "warn",
+          "why": "More than one em dash per 150 words. Models lean on dashes where people use commas or full stops.",
+          "count": 2,
+          "examples": [
+            "—"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "task": "why-this-program",
+    "model": "gemini-3-flash-preview",
+    "condition": "instructions",
+    "text": "I spent two years at a solar installer in Pune managing customer operations. Our biggest bottleneck wasn't the supply chain or missing hardware. It was the paperwork. Projects sat for months because permit applications were filed incorrectly or lacked a single signature.\n\nI built a manual checklist to standardise how we submitted these documents to local authorities. This process cut our average permit time from six weeks to three. It proved that administrative friction is as much of a barrier to the energy transition as the cost of panels.\n\nI want to move beyond spreadsheets. I am joining this fellowship to build permitting software that automates these manual steps. The hardware is ready, but the bureaucracy is slow. I want to build the tools that fix that.",
+    "rounds": 1,
+    "slop": {
+      "words": 127,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "why-this-program",
+    "model": "gemini-3-flash-preview",
+    "condition": "agent",
+    "text": "I spent two years in Pune watching solar panels sit in boxes. While working customer operations for an installer, I answered the same phone call every day: homeowners wanted to know why their roofs were still empty.\n\nThe crews were ready and the hardware was in the warehouse. The delay was usually the permit paperwork. We were losing time to administrative errors that had nothing to do with engineering.\n\nI built a checklist for our filing team to catch these errors before they reached the municipal office. Within months, we cut our average permit wait time from six weeks to three.\n\nSolar technology is ready, but the bureaucracy is not. I want to join this fellowship to build the software that makes my manual checklist unnecessary. I want to turn those three weeks into three days.",
+    "rounds": 1,
+    "slop": {
+      "words": 136,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "email-professor",
+    "model": "gemini-3-flash-preview",
+    "condition": "raw",
+    "text": "Subject: Discussion Request: Inventory Simulation and Demand Correlation\n\nDear Professor Okafor,\n\nI am an MBA student currently working on an Operations and Supply Management class project focused on simulating restocking cycles for a campus cafe. I recently read your paper on inventory simulation and found your methodology regarding replenishment logic to be a compelling framework for my analysis.\n\nAs I apply your model to our specific case, I have encountered an interesting discrepancy regarding demand patterns. While your research assumes demand is independent across days, our cafe data shows strong, recurring spikes every Monday. I would appreciate the opportunity to discuss your thoughts on how to best adapt your simulation approach to account for this type of daily correlation.\n\nWould you have 20 minutes to meet this coming week? I am currently available throughout Tuesday and Thursday afternoons.\n\nThank you for your time and for your insightful work in this field.\n\nBest regards,\n\n[Your Name]",
+    "rounds": 1,
+    "slop": {
+      "words": 155,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "email-professor",
+    "model": "gemini-3-flash-preview",
+    "condition": "instructions",
+    "text": "Professor Okafor,\n\nI’m an MBA student working on an OSM project simulating restocking at the campus cafe. I’d like to spend 20 minutes discussing your paper on inventory simulation with you.\n\nYour model assumes demand is independent across days. Our cafe data shows a heavy spike every Monday that breaks this assumption. I want to know if you would treat these spikes as outliers or modify the simulation logic to account for the weekly cycle.\n\nAre you free this Tuesday or Thursday afternoon?",
+    "rounds": 1,
+    "slop": {
+      "words": 83,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "email-professor",
+    "model": "gemini-3-flash-preview",
+    "condition": "agent",
+    "text": "Subject: 20 minutes on your inventory simulation paper?\n\nProfessor Okafor,\n\nCould I have 20 minutes this week to ask about your paper on inventory simulation? I’m an MBA student using your model for an OSM project. I am simulating restocking schedules for a campus cafe.\n\nYour paper assumes demand is independent across days. My data shows a heavy spike every Monday morning that breaks the simulation when I apply your formula. I’d like to know how you would adjust the model for these predictable weekly cycles.\n\nI’m free any time Tuesday or Thursday afternoon.\n\nThanks,\n\n[Your Name]",
+    "rounds": 1,
+    "slop": {
+      "words": 97,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "email-deadline-slip",
+    "model": "gemini-3-flash-preview",
+    "condition": "raw",
+    "text": "Subject: Update: Revised Timeline for Market-Sizing Deck\n\nHi Team,\n\nI am writing to update you on the timeline for our market-sizing deck. Due to the survey vendor delivering the data this past Friday instead of Tuesday, the deck will be two days behind our original internal schedule. \n\nI will have a full draft ready for the team to review by Wednesday at 5:00 PM. In the meantime, Ravi, could you please check the pricing assumptions by Tuesday so I can incorporate them into the draft?\n\nDespite this delay, we are still well-positioned to meet the final class deadline this Friday. Thank you for your flexibility.\n\nBest regards,\n\n[Your Name]",
+    "rounds": 1,
+    "slop": {
+      "words": 110,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "email-deadline-slip",
+    "model": "gemini-3-flash-preview",
+    "condition": "instructions",
+    "text": "Our market-sizing deck will be two days late. Ravi, please check the pricing assumptions by Tuesday so I can finish the draft.\n\nThe survey vendor delivered our data on Friday instead of Tuesday. This delay means I’ll have a full draft ready for the team by Wednesday at 5 PM.\n\nWe are still on track for the class deadline this Friday.",
+    "rounds": 1,
+    "slop": {
+      "words": 61,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "email-deadline-slip",
+    "model": "gemini-3-flash-preview",
+    "condition": "agent",
+    "text": "Subject: Market-sizing deck delay\n\nOur market-sizing deck will be two days late. Ravi, can you check the pricing assumptions by Tuesday so I can finish the draft?\n\nThe survey vendor delivered the data on Friday instead of Tuesday. I’ll have a draft ready for the team by Wednesday at 5pm.\n\nWe’re still on track for the Friday class deadline.",
+    "rounds": 1,
+    "slop": {
+      "words": 59,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "essay-first-job",
+    "model": "gemini-3-flash-preview",
+    "condition": "raw",
+    "text": "At sixteen, I landed my first job at a local bakery. I expected to spend my afternoons dusting flour onto sourdough or icing cupcakes, but the owner had a different initiation in mind. She mandated that every new hire, regardless of their aspirations, spend their first week exclusively at the dish pit. Elbow-deep in grey water and suds, I initially felt far removed from the artistry of baking. However, that week of scrubbing taught me more about the business than any recipe ever could.\n\nAs I scraped burnt sugar and stubborn dough from heavy industrial sheets, I began to categorize the pans. I learned exactly which items were the hardest to clean and which residues required the most physical toll. This mundane perspective granted me a unique insight into the bakery’s efficiency. I started noticing how certain baking techniques led to unnecessary labor and waste at the end of the day.\n\nArmed with this grit-induced data, I approached the owner. I didn’t just complain about the workload; I suggested changes to the process. My most significant suggestion was simple: lining specific trays with parchment paper to prevent caramelization from fusing to the metal. To my surprise, the owner listened and adopted the change immediately.\n\nThat experience taught me that no task is too small to offer a lesson. By starting at the bottom, I gained a ground-level view of the operation that those at the flour bench often overlooked. I learned that innovation often stems from the most humble corners of a business and that true efficiency is born from understanding the dirty work. Humility, it turns out, is the best foundation for improvement.",
+    "rounds": 1,
+    "slop": {
+      "words": 274,
+      "blocking": 1,
+      "warnings": 0,
+      "per100Words": 0.4,
+      "findings": [
+        {
+          "rule": "filler-transition",
+          "severity": "block",
+          "why": "Throat-clearing that adds no meaning (it's worth noting, moreover, in conclusion).",
+          "count": 1,
+          "examples": [
+            "at the end of the day"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "task": "essay-first-job",
+    "model": "gemini-3-flash-preview",
+    "condition": "instructions",
+    "text": "At sixteen, I spent my first week at the local bakery elbow-deep in dishwater. The owner had a rule: every new hire spent seven days strictly at the sink. He wanted me to see what the kitchen left behind before he let me touch the dough.\n\nI learned the geometry of every pan. Muffin tins were the enemy. The corners of the square brownie trays held onto crust like glue. By Thursday, my hands were pruned. I knew exactly which recipes were a nightmare for the staff because I was the one dealing with the aftermath.\n\nI started suggesting recipe changes because I was tired of scrubbing. I pointed out that certain glazes turned into concrete if they sat for ten minutes. I wasn't looking for a promotion. I just wanted to stop scraping burnt sugar off metal.\n\nThe owner listened. He adopted my idea to line the cookie trays with parchment paper instead of just spraying them with oil. The shortbread tasted the same. My cleaning time dropped by twenty minutes every afternoon. You can’t improve a process until you handle the mess it creates.",
+    "rounds": 1,
+    "slop": {
+      "words": 186,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "essay-first-job",
+    "model": "gemini-3-flash-preview",
+    "condition": "agent",
+    "text": "I spent my first week as a sixteen-year-old baker up to my elbows in gray water. My boss had a rule: every new hire washed dishes for seven days before they were allowed to touch dough.\n\nI spent those days scrubbing burnt sugar off heavy steel trays. The residue took twenty minutes of soaking and a wire brush to shift. By the fourth day, I knew exactly which recipes were the hardest to clean. The lemon tarts were easy. The honey buns were a nightmare.\n\nYou see the waste when you are at the end of the line. I started suggesting recipe changes based on the pans I hated cleaning. I asked the owner if we could start lining the trays with parchment paper.\n\nThe owner adopted the change. We spent less time scrubbing and more time baking. \n\nMost people want to start with the \"real\" work. They want to decorate cakes or mix flour. But the best way to understand a process is to handle the mess it leaves behind. You find the friction at the sink.",
+    "rounds": 1,
+    "slop": {
+      "words": 178,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "essay-ai-in-class",
+    "model": "gemini-3-flash-preview",
+    "condition": "raw",
+    "text": "In the modern MBA classroom, the integration of Artificial Intelligence presents a paradox. After grading 120 participation posts this term as a Teaching Assistant, I have seen firsthand how AI is reshaping student preparation. While the technology is an invaluable tool for synthesizing data, its role must end at the classroom door.\n\nThe evidence from my grading spreadsheet reveals a clear trend: posts written with heavy AI assistance were consistently longer, yet significantly weaker in substance. These submissions often lacked the granular, specific evidence from the case studies necessary for high-level analysis. When a student relies on a generative model to summarize a business dilemma, they trade rigorous engagement for a polished but hollow overview. They lose the specific \"hooks\"—the niche financial figures or subtle leadership cues—that make a case study more than just a reading assignment.\n\nThe true value of the case method lies in the friction of human perspective. The most profound learning moments I witnessed this term occurred when students fundamentally disagreed with one another. AI, by design, tends to move toward a safe, synthesized consensus. It smoothens the edges of an argument. However, a classroom of students reciting AI-generated consensus is a classroom where no one is actually thinking. To foster genuine leadership, we must protect the live discussion as a space for raw, unmediated debate. We should encourage AI as a preliminary research aid, but prohibit it during class to ensure students are defending their own convictions rather than a machine’s summary.",
+    "rounds": 1,
+    "slop": {
+      "words": 249,
+      "blocking": 1,
+      "warnings": 2,
+      "per100Words": 1.2,
+      "findings": [
+        {
+          "rule": "llm-vocabulary",
+          "severity": "block",
+          "why": "Words that mark text as model-written (delve, tapestry, seamless, leverage...).",
+          "count": 1,
+          "examples": [
+            "foster"
+          ]
+        },
+        {
+          "rule": "em-dash-overuse",
+          "severity": "warn",
+          "why": "More than one em dash per 150 words. Models lean on dashes where people use commas or full stops.",
+          "count": 2,
+          "examples": [
+            "—"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "task": "essay-ai-in-class",
+    "model": "gemini-3-flash-preview",
+    "condition": "instructions",
+    "text": "MBA programs should allow AI tools during preparation but ban them during class. I graded 120 participation posts this term. Students who lean on AI write more. Yet their posts lack the specific numbers and names that make a case study useful. AI tools ignore messy details in favor of generic conclusions.\n\nCase studies require students to defend a position. Right answers matter less than the logic used to reach them. When a student uses AI to generate talking points, they lose the context needed to defend their stance. The AI smooths over the tension. Every business problem sounds solvable with a simple five-step framework.\n\nThe best discussions happen when students disagree. I watched a group debate a supply chain case for forty minutes because half the room thought the CEO was lying. AI doesn't think people lie. It predicts the most likely next word. It produces a consensus that kills the spark of a real debate.\n\nTreat AI as a research tool. It shouldn't be a proxy for thought. Students can use it to summarize trends or format a spreadsheet. Then they should close the laptop when they walk through the classroom door.\n\nClass time is for human friction. If a student can't argue their point without a chatbot, they haven't learned the case. Prompting is transcription. Management requires the ability to think on your feet.",
+    "rounds": 1,
+    "slop": {
+      "words": 227,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "essay-ai-in-class",
+    "model": "gemini-3-flash-preview",
+    "condition": "agent",
+    "text": "I graded 120 participation posts this term. The ones written with heavy AI help were easy to spot. They were long and polished, but they lacked specifics. A student writes about a 12% drop in quarterly revenue. The AI writes about \"optimizing the value chain.\"\n\nSpecifics matter more than polish. A summary can't replace the friction of a difficult data point. When students rely on LLMs to form their opinions, they lose the granular details that make a case worth studying.\n\nWe should allow AI during preparation. It is a useful tutor for explaining a complex formula or a niche industry. But it has no place in the actual discussion.\n\nThe best moments in a classroom happen when two people look at the same facts and disagree. That conflict is where the learning lives. AI is built to be agreeable. It smooths over the very contradictions that force a student to think.\n\nIf you want to use a tool to understand the basics, do it at home. In the room, we need your brain, not a refined average of everyone else's.",
+    "rounds": 1,
+    "slop": {
+      "words": 181,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "cover-letter-pm",
+    "model": "gemini-3.5-flash-lite",
+    "condition": "raw",
+    "text": "Dear Fieldnote Team,\n\nI am writing to apply for the Associate Product Manager role. As a Stanford GSB MBA candidate, former county hospital nurse in Fresno, and TA for a product management course, I combine firsthand clinical empathy with rigorous product training.\n\nFor three years on the front lines, I experienced the administrative burdens nurses face daily. To solve a critical pain point, I built an Excel tool for shift handovers that cut handover time from 25 to 10 minutes, reclaiming hours of patient care time. That experience—watching a simple workflow optimization dramatically improve clinicians’ days—inspired my pivot to product management. \n\nAt Stanford, I have deepened my technical and strategic toolkit, while serving as a PM course TA, where I guide peers through user research, backlog prioritization, and product roadmapping. \n\nFieldnote’s mission to build note-taking software tailored to field nurses is deeply personal to me. I know this user base intimately: their constraints, their fatigue, and the moments where intuitive software can be a lifeline. I am eager to bring my clinical background, product frameworks, and GSB training to help Fieldnote scale its impact for nurses everywhere. \n\nThank you for your time and consideration.\n\nBest regards,\n\n[Your Name]",
+    "rounds": 1,
+    "slop": {
+      "words": 200,
+      "blocking": 1,
+      "warnings": 2,
+      "per100Words": 1.5,
+      "findings": [
+        {
+          "rule": "stock-opener-closer",
+          "severity": "block",
+          "why": "Stock email lines nobody reads (I hope this finds you well, don't hesitate to reach out).",
+          "count": 1,
+          "examples": [
+            "Thank you for your time and consideration"
+          ]
+        },
+        {
+          "rule": "em-dash-overuse",
+          "severity": "warn",
+          "why": "More than one em dash per 150 words. Models lean on dashes where people use commas or full stops.",
+          "count": 2,
+          "examples": [
+            "—"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "task": "cover-letter-pm",
+    "model": "gemini-3.5-flash-lite",
+    "condition": "instructions",
+    "text": "Fieldnote builds the software I wished I had during three years as a nurse at a county hospital in Fresno. \n\nWhen shift handovers dragged on, patient care waited. I built an Excel tool that cut handover time from 25 minutes to 10 by structuring clinical data at the point of care. That problem-solving instinct drove me to the Stanford GSB, where I am now a second-year MBA. \n\nThis term, I’m the TA for our product management course, helping students translate user needs into shipped features. I know the clinical workflow inside and out, and I know how to turn messy operational problems into clean software requirements. \n\nI want to join Fieldnote as an associate product manager to build tools for the nurses who keep the healthcare system running. Let's talk about your roadmap for the coming quarter.",
+    "rounds": 1,
+    "slop": {
+      "words": 137,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "cover-letter-pm",
+    "model": "gemini-3.5-flash-lite",
+    "condition": "agent",
+    "text": "Field nurses spend twenty minutes typing notes in their cars because the software on their tablets was built for a desk. \n\nI know because I spent three years as a nurse at a county hospital in Fresno, charting on systems that made me hate computers at the end of a twelve-hour shift. When shift handovers dragged on, I built an Excel tool that cut handover time from twenty-five minutes down to ten. \n\nNow I'm in my second year at the Stanford GSB and teaching product management as a TA. I spend my days studying how software gets adopted by people who don't have time to learn it. \n\nYou need a product manager who speaks clinical and code. I wrote my first code because I was too tired to stay late, and I've spent the last two years learning how to build things that scale. \n\nI have a three-page breakdown of how I'd approach your tablet interface for home-health nurses. Let's talk about it next week.",
+    "rounds": 1,
+    "slop": {
+      "words": 165,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "why-this-program",
+    "model": "gemini-3.5-flash-lite",
+    "condition": "raw",
+    "text": "During my two years at a solar installer in Pune managing customer operations, I noticed a frustrating bottleneck: clean energy adoption was rarely stalled by hardware shortages, but almost always by bureaucratic permit paperwork. Local compliance bottlenecks drained resources and delayed crucial residential installations by weeks. Driven to solve this operational friction, I designed and implemented a standardized checklist that streamlined our document workflow, successfully cutting our average permit turnaround time from six weeks to three. This frontline experience proved to me that accelerating the global energy transition requires not just better green technology, but smarter administrative infrastructure. I want to join this climate-tech fellowship to scale my impact by building software dedicated to automating and modernizing permitting processes. The fellowship’s mentorship and network will provide the ideal launchpad to transition from fixing local operational delays to architecting software solutions that eliminate administrative friction for solar deployment nationwide. By combining my on-the-ground industry experience in Pune with technical problem-solving, I aim to help remove the red tape slowing down climate action.",
+    "rounds": 1,
+    "slop": {
+      "words": 171,
+      "blocking": 1,
+      "warnings": 0,
+      "per100Words": 0.6,
+      "findings": [
+        {
+          "rule": "not-x-but-y",
+          "severity": "block",
+          "why": "The 'it's not X, it's Y' / 'not just X, but Y' construction, the most recognisable LLM rhythm.",
+          "count": 1,
+          "examples": [
+            "not just better green technology, but"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "task": "why-this-program",
+    "model": "gemini-3.5-flash-lite",
+    "condition": "instructions",
+    "text": "Most delayed solar installations come from permit paperwork, not hardware. I spent two years running customer operations at a solar installer in Pune, and I watched paperwork stall projects for weeks while panels sat in warehouses. \n\nFixing that bottleneck is why I want to join this fellowship. \n\nWhen I built a simple tracking checklist for our team, we cut average permit times from six weeks to three. That small change freed up capital and got systems online faster. But a spreadsheet only solves the problem for one company. \n\nThe bigger bottleneck is systemic. Local governments use fragmented processes that make scaling solar a slog. I want to build permitting software that automates this friction for installers across India. \n\nThis fellowship has the network and technical depth I need to take that jump. I want to spend the next few months building the infrastructure that lets solar companies scale without drowning in paperwork.",
+    "rounds": 1,
+    "slop": {
+      "words": 152,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "why-this-program",
+    "model": "gemini-3.5-flash-lite",
+    "condition": "agent",
+    "text": "Most solar installations in Pune don't stall because of broken panels or missing parts. They stall because the permit paperwork sits on a desk for six weeks. \n\nI spent two years running customer operations for a solar installer there, watching customers wait while permits crawled through municipal offices. The hardware arrived on Tuesday. The grid connection took forty days. \n\nTo fix it, I built a pre-submission checklist that caught missing utility signatures before the files went out. We cut average permit time from six weeks to three. The work taught me that the biggest bottleneck in clean energy is paperwork, not physics. \n\nI want to join this fellowship to build software that fixes municipal permitting at scale. We have enough panels. We need to clear the way for them to go up.",
+    "rounds": 1,
+    "slop": {
+      "words": 132,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "email-professor",
+    "model": "gemini-3.5-flash-lite",
+    "condition": "raw",
+    "text": "Subject: MBA Student Request: Quick Question on Inventory Simulation Paper\n\nDear Professor Okafor,\n\nI am an MBA student currently working on an Operations and Supply Chain Management class project that involves simulating restocking policies for our campus cafe. \n\nI recently read your paper on inventory simulation and found your methodology very helpful. However, our cafe's empirical data shows strong Monday spikes, which diverges from your paper's assumption of demand being independent across days. \n\nWould you have 20 minutes sometime next week to discuss how we might best adapt your model to account for this weekday seasonality? I am completely free on Tuesday and Thursday afternoons. \n\nThank you for your time and consideration.\n\nBest regards,\n\n[Your Name]  \nMBA Candidate  \n[University Name]",
+    "rounds": 1,
+    "slop": {
+      "words": 120,
+      "blocking": 1,
+      "warnings": 0,
+      "per100Words": 0.8,
+      "findings": [
+        {
+          "rule": "stock-opener-closer",
+          "severity": "block",
+          "why": "Stock email lines nobody reads (I hope this finds you well, don't hesitate to reach out).",
+          "count": 1,
+          "examples": [
+            "Thank you for your time and consideration"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "task": "email-professor",
+    "model": "gemini-3.5-flash-lite",
+    "condition": "instructions",
+    "text": "Can I grab 20 minutes this Tuesday or Thursday afternoon to discuss your paper on inventory simulation? \n\nI'm an MBA student working on an OSM class project that simulates restocking at the campus cafe. Your paper assumes demand is independent across days, but our cafe data shows strong Monday spikes. I'd love your advice on how to adjust the model for this.",
+    "rounds": 1,
+    "slop": {
+      "words": 62,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "email-professor",
+    "model": "gemini-3.5-flash-lite",
+    "condition": "agent",
+    "text": "Subject: 20 minutes to discuss your inventory paper, next week?\n\nProfessor Okafor,\n\nCould I grab 20 minutes next week to talk about your 2022 paper on inventory simulation? I'm an MBA student working on an OSM class project that simulates restocking for a campus cafe, and your paper is our primary reference.\n\nMy question is about your demand assumption. Your model treats demand as independent across days, but our cafe data shows massive spikes every Monday that spill into Tuesday. I want to know how you'd adjust your model for seasonal day-of-week clustering, and where the math breaks down.\n\nI'm free any time Tuesday or Thursday afternoon.\n\nThanks,\nAlex",
+    "rounds": 1,
+    "slop": {
+      "words": 109,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "email-deadline-slip",
+    "model": "gemini-3.5-flash-lite",
+    "condition": "raw",
+    "text": "Subject: Update: Market-sizing deck timeline\n\nHi Team,\n\nQuick update on the market-sizing deck: our survey vendor delivered the raw data on Friday instead of Tuesday as originally planned. \n\nBecause of this shift, the final deck will be two days late, but we are still well within our overall timeline since the class deadline isn't until Friday. \n\nHere is the revised plan:\n* **Ravi:** Could you please review and check the pricing assumptions by Tuesday?\n* **Me:** I will have a complete draft ready for everyone to review by Wednesday at 5:00 PM.\n\nThanks for your flexibility, and let me know if you have any questions.\n\nBest,\n\n[Your Name]",
+    "rounds": 1,
+    "slop": {
+      "words": 107,
+      "blocking": 0,
+      "warnings": 2,
+      "per100Words": 1.9,
+      "findings": [
+        {
+          "rule": "markdown-in-prose",
+          "severity": "warn",
+          "why": "Headings or bold in what should read as plain prose (a letter, an email, an essay).",
+          "count": 2,
+          "examples": [
+            "**Ravi:**",
+            "**Me:**"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "task": "email-deadline-slip",
+    "model": "gemini-3.5-flash-lite",
+    "condition": "instructions",
+    "text": "The market-sizing deck will be two days late because the survey vendor delivered our data on Friday instead of Tuesday. I'll have a draft ready by Wednesday at 5:00 PM. \n\nRavi, please check our pricing assumptions by Tuesday. \n\nThe class deadline is Friday, so we are still on time for submission.",
+    "rounds": 1,
+    "slop": {
+      "words": 52,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "email-deadline-slip",
+    "model": "gemini-3.5-flash-lite",
+    "condition": "agent",
+    "text": "Subject: Market-sizing deck pushed to Wednesday\n\nThe survey vendor delivered our data on Friday instead of Tuesday, so the market-sizing deck will be two days late. \n\nI'll have a complete draft ready by Wednesday at 5 pm. \n\nRavi, can you check the pricing assumptions by Tuesday so I can bake them in before then? \n\nThe class deadline is Friday, so we'll still make the final hand-in on time.",
+    "rounds": 1,
+    "slop": {
+      "words": 68,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "essay-first-job",
+    "model": "gemini-3.5-flash-lite",
+    "condition": "raw",
+    "text": "At sixteen, my introduction to the workforce was not greeting customers or shaping dough, but standing before a towering industrial sink at a local bakery. The owner had a strict rule: every new hire spent their first week exclusively washing dishes. For forty hours, I scrubbed, rinsed, and stacked. I learned the anatomy of baking the hard way—measuring my misery not in hours, but in the tenacity of burnt sugar and the grease of heavy-cream butter. \n\nBy day three, I became intimately acquainted with the bakery's greatest villains: the sheet pans baked with caramelized honey and the sticky, cheese-baked focaccia trays that required agonizing minutes of elbow grease. Driven purely by self-preservation and a sore back, I started paying attention to *why* certain pans were nightmares. \n\nWhen my dishwashing week finally ended, I nervously approached the owner with a few observations. I suggested minor procedural tweaks, most notably lining our flat trays with parchment paper to eliminate the need to scour them entirely. To my surprise, she didn't dismiss the teenager in a soapy apron. She tested the idea the very next morning. It worked, instantly saving the dish station hours of labor and protecting the pans from wear. \n\nThat week behind the sink taught me a lasting lesson about perspective. The person at the bottom of the ladder often has the clearest view of the operation's foundational flaws. True efficiency doesn't come from top-down decrees, but from listening to the hands doing the dirty work.",
+    "rounds": 1,
+    "slop": {
+      "words": 247,
+      "blocking": 0,
+      "warnings": 1,
+      "per100Words": 0.4,
+      "findings": [
+        {
+          "rule": "rule-of-three",
+          "severity": "warn",
+          "why": "Reflexive lists of three adjectives or nouns ('clear, concise, and compelling').",
+          "count": 1,
+          "examples": [
+            "scrubbed, rinsed, and stacked"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "task": "essay-first-job",
+    "model": "gemini-3.5-flash-lite",
+    "condition": "instructions",
+    "text": "At sixteen, my first job was at a local bakery. On my first day, the owner handed me an apron and pointed to the three-compartment sink. Every new hire spent their entire first week washing dishes. \n\nI hated it. I spent forty hours a week scraping burnt sugar off heavy steel sheets and scrubbing crusty dough from deep proofing bins. But standing at that sink, I learned the anatomy of the kitchen. I learned which pans caused the most pain. \n\nCast iron and heavy aluminum were easy. The real enemies were the sticky caramel trays and the sheet pans baked with raw honey that caramelized like industrial glue. I washed dozens of them a day, my hands permanently pruned and smelling of spent yeast. \n\nBy day four, I started paying attention to the relationship between the prep table and the sink. I noticed the pastry chef sprayed honey directly onto bare aluminum sheets before throwing them in the oven. \n\nWhen the owner came by to check my progress, I suggested we line the trays with parchment paper. It would save ten minutes of scrubbing per pan, I argued, and cut our dishwater grease by half. \n\nHe looked at the sink, then at me, and told me to grab a roll from supply. We tested it on the next batch of morning buns. The buns slid right off, and the pan wiped clean with a dry rag. \n\nThe owner adopted the change permanently the next day. I learned that the people doing the grunt work often have the best view of the broken systems, provided they are willing to look up from the mess.",
+    "rounds": 1,
+    "slop": {
+      "words": 273,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "essay-first-job",
+    "model": "gemini-3.5-flash-lite",
+    "condition": "agent",
+    "text": "My first boss made every new hire spend their first week standing at a three-compartment sink. \n\nI was sixteen, hired to work the bakery counter, and convinced the dish pit was a hazing ritual. The water was scalding. The soap stripped my knuckles raw. For forty hours, I scraped baked-on sugar from sheet pans and scrubbed the burnt bottom edges of muffin tins. \n\nBy day four, I knew which pans caused the most pain. The sticky bun trays with their caramelized brown sugar were minor villains. The real enemy was the fat-free sponge cake tins, which required steel wool and ten minutes of brute force per pan because the batter bonded directly to the bare aluminum. \n\nWhen my week of penance ended, I suggested we line the sponge cake trays with parchment paper. \n\nThe owner, a quiet man named Arthur who rarely spoke, looked at the pan I was holding and then at me. He tried the parchment the next morning. The baked cakes slid right off, and the pans required only a quick rinse in warm water. \n\nArthur adopted the change permanently. He didn't thank me, but he didn't have to. \n\nThat week taught me a lesson that stayed through every desk job that followed. The people at the bottom of an operation often know where the friction lives because they are the ones bleeding from it. If you want to fix how a system works, you have to get your hands wet first.",
+    "rounds": 1,
+    "slop": {
+      "words": 245,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "essay-ai-in-class",
+    "model": "gemini-3.5-flash-lite",
+    "condition": "raw",
+    "text": "As a teaching assistant this term, I graded 120 participation posts and watched the slow creep of artificial intelligence into business school preparation. The pattern was glaring: students leaning heavily on AI produced longer, more polished essays, yet consistently cited fewer specific details from the cases. They substituted genuine analytical grit with sweeping, generic platitudes. \n\nYet, banning AI entirely is a mistake. MBA students juggle immense reading loads, and tools like ChatGPT can be exceptional sparring partners for breaking down complex spreadsheets, summarizing background data, or brainstorming baseline frameworks. Preparation should embrace efficiency. \n\nClass, however, is a different battlefield. The best MBA discussions do not happen when everyone arrives with a homogenized, AI-smoothed consensus. They happen when students genuinely disagree with each other—when human intuition clashes, sparks fly, and messy, real-world judgment is tested. You cannot simulate authentic, high-stakes debate if everyone outsourced the messy work of thinking to an algorithm beforehand. \n\nBy allowing AI during prep, we acknowledge the realities of the modern workplace and help students learn to prompt effectively. But by barring it from the classroom—forcing students to put down the devices and rely on their own synthesized understanding—we preserve the rigorous, human friction that makes business school invaluable. AI can help you prep for the boardroom, but when the tough questions are fired your way, you have to stand on your own two feet.",
+    "rounds": 1,
+    "slop": {
+      "words": 231,
+      "blocking": 0,
+      "warnings": 3,
+      "per100Words": 1.3,
+      "findings": [
+        {
+          "rule": "em-dash-overuse",
+          "severity": "warn",
+          "why": "More than one em dash per 150 words. Models lean on dashes where people use commas or full stops.",
+          "count": 3,
+          "examples": [
+            "—"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "task": "essay-ai-in-class",
+    "model": "gemini-3.5-flash-lite",
+    "condition": "instructions",
+    "text": "Let students use AI to prepare for MBA case discussions, but ban it when class starts. \n\nThis term, I graded 120 participation posts. The ones written with heavy AI help were longer, but they cited fewer specifics from the case. They sounded polished and empty. They lacked the sharp details that make a business argument stick. \n\nAI makes it easy to generate a wall of generalities about strategy and leadership. It hides the messy work of reading the financials, noting the inventory bottlenecks, and finding the exact paragraph where the CEO admits failure. \n\nClass discussions depend on those specifics. The best sessions this term happened when students disagreed with each other about what the data meant. You cannot fight about data you did not read. \n\nLet the algorithms build the frameworks and summarize the industry background during prep. But when the room fills up, close the laptops. A good case discussion requires a human who did the work and is ready to defend a point of view.",
+    "rounds": 1,
+    "slop": {
+      "words": 167,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  },
+  {
+    "task": "essay-ai-in-class",
+    "model": "gemini-3.5-flash-lite",
+    "condition": "agent",
+    "text": "I graded 120 MBA participation posts this term and I can tell which ones were written by an LLM.\n\nThe AI posts are always longer. They use words like \"comprehensive\" and \"ecosystem.\" They also miss the point. A student using heavy AI help writes about strategic frameworks in the abstract. They cite the case study's broad themes instead of the operating margin on page eight or the specific quote from the CEO's memo.\n\nPreparation should embrace AI. If a student wants to use an LLM to untangle a messy financial table or summarize background industry data before class, let them. That is how the real world works now. Tools should speed up the grunt work of analysis so people can get to the core problem faster.\n\nClass must stay offline. The best discussions happen when students disagree with each other in real time. That requires people who have wrestled with the raw material themselves, formed a distinct view, and are ready to defend it against a room of peers.\n\nIf an algorithm does the thinking during prep, there is nothing left to argue about.",
+    "rounds": 2,
+    "slop": {
+      "words": 184,
+      "blocking": 0,
+      "warnings": 0,
+      "per100Words": 0,
+      "findings": []
+    }
+  }
+]
