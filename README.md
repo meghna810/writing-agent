@@ -33,7 +33,10 @@ Here the instruction is backed by a check the model can't talk its way past.
 
 Needs Node 24+ and model access. Free: a Gemini API key from
 [Google AI Studio](https://aistudio.google.com/apikey), as `GOOGLE_GENERATIVE_AI_API_KEY=...` in
-`.env.local`. Without it the agent uses Claude through Vercel AI Gateway.
+`.env.local`. The agent uses `gemini-2.5-flash` and the eval judge `gemini-3.1-flash-lite`; change
+them with `WRITING_MODEL` and `WRITING_JUDGE_MODEL`. Free-tier quotas are per model and small
+(some models allow only 20 requests a day), so if one runs out, switch models. Without a Gemini key
+the agent uses Claude through Vercel AI Gateway.
 
 ```bash
 npm install

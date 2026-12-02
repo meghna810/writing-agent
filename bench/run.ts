@@ -90,10 +90,14 @@ const outputs: Output[] = [];
 const wins: Record<string, Record<Condition, number>> = {};
 const games: Record<string, number> = {};
 
-for (const model of models) {
+const done: Record<string, number> = {};
+let stopped = "";
+outer: for (const model of models) {
   wins[model] = { raw: 0, instructions: 0, agent: 0 };
   games[model] = 0;
+  done[model] = 0;
   for (const t of tasks) {
+   try {
     const byCond = {} as Record<Condition, Output>;
     for (const c of CONDITIONS) {
       const o = await write(model, c, t);
@@ -107,19 +111,29 @@ for (const model of models) {
       if (w === "tie") { wins[model][p] += 0.5; wins[model][q] += 0.5; } else wins[model][w]++;
     }
     writeFileSync(path.join(outDir, "outputs.json"), JSON.stringify(outputs, null, 2));
+    done[model]++;
+   } catch (e) {
+    // Free-tier daily quotas run out mid-run: keep finished tasks, drop the partial one, report.
+    stopped = `Stopped at ${model} / ${t.id}: ${String(e).slice(0, 160)}`;
+    console.error(stopped);
+    for (let i = outputs.length - 1; i >= 0; i--) if (outputs[i].model === model && outputs[i].task === t.id) outputs.splice(i, 1);
+    break outer;
+   }
   }
 }
+writeFileSync(path.join(outDir, "outputs.json"), JSON.stringify(outputs, null, 2));
 
 const mean = (xs: number[]) => (xs.length ? Math.round((xs.reduce((a, b) => a + b, 0) / xs.length) * 10) / 10 : 0);
 const lines = [
   `# Writing benchmark`,
   ``,
-  `${tasks.length} tasks × ${CONDITIONS.length} conditions × ${models.length} model(s). Judge: ${judgeId} (blind, pairwise, order randomised).`,
+  `Tasks completed per model: ${models.filter((m) => m in done).map((m) => `${m} ${done[m]} of ${tasks.length}`).join(", ")}. ${CONDITIONS.length} conditions. Judge: ${judgeId} (blind, pairwise, order randomised).`,
+  ...(stopped ? ["", `Note: ${stopped}`] : []),
   ``,
-  `| Model | Condition | AI tells per 100 words | Pieces with a blocking tell | Avg words | Judge wins (of ${tasks.length * 2} pairings) |`,
+  `| Model | Condition | AI tells per 100 words | Pieces with a blocking tell | Avg words | Judge wins (max 2 per task) |`,
   `| --- | --- | --- | --- | --- | --- |`,
 ];
-for (const model of models) {
+for (const model of models.filter((m) => done[m])) {
   for (const c of CONDITIONS) {
     const os = outputs.filter((o) => o.model === model && o.condition === c);
     lines.push(`| ${model} | ${c} | ${mean(os.map((o) => o.slop.per100Words))} | ${os.filter((o) => o.slop.blocking > 0).length} of ${os.length} | ${Math.round(mean(os.map((o) => o.slop.words)))} | ${wins[model][c]} |`);
